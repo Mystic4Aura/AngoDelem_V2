@@ -1,0 +1,104 @@
+* {
+    margin: 0%;
+}
+
+* {
+    text-decoration: 0%;
+}
+
+.cabecalho {
+    display: flex;
+    background-color: rgb(208, 20, 20);
+    margin: 0%;
+    padding: 10px;
+    position: fixed;
+    width: 200%;
+}
+
+.AngoDelem {
+    color: white;
+}
+
+.card1-navegacao button {
+    font-weight: 100;
+}
+
+.menu-mavegacao {
+    margin-right: 20px;
+}
+
+.menu {
+    justify-content: center;
+    gap: 35px;
+    background: rgb(231, 225, 225);
+    padding: 15px;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0, 1);
+    border-bottom: 2px solid #ffe6e6;
+}
+
+section {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.corpo1 {
+    width: 400px;
+    height: auto;
+    margin: 2%;
+    padding: 30px;
+    border-radius: 10px;
+    border-bottom: 2px;
+    border-right: 2px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 6px 7px 8px;
+    text-align: center;
+
+}
+
+.legend {
+    background-color: rgb(255, 255, 255);
+    font-size: x-large;
+    padding: 8px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bolder;
+}
+
+.input {
+    width: 100%;
+    cursor: pointer;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border-style: inset;
+    border-color: red;
+    border-radius: 10px;
+    font-weight: bolder;
+}
+
+.botao-enviar > input {
+    width: 100%;
+    cursor: pointer;
+    text-align: center;
+    background-color:black;
+    color: white;
+    border-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: large;
+}
+.corpo2 {
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+}
+.corpo2 > div {
+    text-align: left;
+}
+.rodape {
+    background-color: rgb(208, 20, 20);
+    margin: 0%;
+    padding: 10px;
+    height: 100%;
+}

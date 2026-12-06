@@ -1,0 +1,58 @@
+* {
+    margin: 0%;
+}
+header {
+    background-color: rgb(208, 20, 20);
+    padding: 10px;
+    display: flex;
+    position: sticky;
+    top: 0%;
+    gap: 40px;
+}
+header menu nav a{
+    text-decoration: none;
+    color: azure;
+    padding: 4px;
+}
+header div a {
+    color: azure;
+    text-decoration: none;
+}
+main {
+    margin: 2%;
+    margin-bottom: 10%;
+}
+main article {
+    width: auto;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background-color: rgb(194, 233, 235);
+}
+main section{
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+    gap: 13px;
+}
+main section div {
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgb(245, 67, 67);
+}
+main section div h2 {
+    text-align: center;
+}
+main section div > img{
+    width: 100%;
+    height: 50%;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: rgb(208, 20, 20);
+    margin: 0%;
+    padding: 10px;
+    height: 100%;
+}

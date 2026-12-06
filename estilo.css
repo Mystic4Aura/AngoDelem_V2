@@ -1,0 +1,83 @@
+*{
+    margin: 0%;
+}
+*{
+    text-decoration: 0%;
+}
+.cabecalho {
+    display: flex;
+    background-color: rgb(208, 20, 20);
+    margin: 0%;
+    padding: 10px;
+    position: fixed;
+    width: 200%;
+}
+.AngoDelem {
+    color:white;
+}
+
+.card1-navegacao button {
+       font-weight: 100;
+}
+.menu-navegacao { margin-right: 20px; 
+}
+.menu { display: flex;
+    justify-content: center;
+    gap: 35px;
+    background: white;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgb(0,0,0,0,1);
+    border-bottom: 2px solid #ffe6e6;
+}
+.apresentacao {
+    background-image: url("spor.html/fundo.jpg");
+    background-size: 100% 100%;
+    height: 300px;
+    margin: 1%;
+    padding: 10px;
+    color: white;
+}
+.section-card {
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+
+}
+.card {
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgb(245, 67, 67);
+    transition: 0.9ms;
+    text-align: center;
+    padding: 10px;
+
+}
+.card:hover {
+    transform: translate(23px) scale(0.9ms);
+    
+}
+.card > img{
+    width: 100%;
+    height: 50%;
+    border-radius: 20px;
+
+}
+.card > img{
+    display: flex;
+    flex-wrap: wrap;
+}
+.apresentacao1 {
+    background-image: url("spor.html/IMG-20261023-WA2511.jpg");
+    background-size: 500% 500%;
+    height: 200px;
+    margin: 0%;
+    padding: 50px;
+    color:black; }
+
+.rodape {
+    background-color: rgb(208, 20, 20); 
+    margin: 0%;
+    padding: 10px;
+    height: 100%;
+}
+
