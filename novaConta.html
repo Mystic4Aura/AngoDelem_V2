@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estiloNovaConta.css">
+    <script src="js/script.js/novaConta.js"></script>
+    <title>AngoDelem | Criar nova conta</title>
+</head>
+<body>
+    <!-- CABECALHO -->
+    <header class="cabecalho">
+        <div class="AngoDelem">
+            <h1>🛒ANGO DELEM </h1>
+        </div>&nbsp;&nbsp;
+        <menu class="menu-navegacao">
+         <nav class="card1-navegacao">
+            <a href="Index.html" style="color: azure;">Início</a>&nbsp;&nbsp;&nbsp;
+         <a href="Eletrônico.html" style="color: azure;">Eletrônicos</a>&nbsp;&nbsp;
+         <a href="Casa.html" style="color: azure;">Casa</a>&nbsp;&nbsp;&nbsp;
+         <a href="Beleza.html" style="color: azure;">Beleza</a>&nbsp;&nbsp;&nbsp;
+         <a href="Acessório.html" style="color: azure;">Acessórios</a>&nbsp;&nbsp;&nbsp;
+         <a href="Sport.html" style="color: azure;">Sportes</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+         <a href="Contactos.html" style="color: azure;">Contactos</a>&nbsp;&nbsp;&nbsp;
+            <a href="Login.html" style="color:azure">👤Conta</a>&nbsp;
+            <a href="Compras.html" style="color: azure;">🛒Carrinho</a>
+         </nav>
+      </menu>
+    </header><br><br><br><br>
+    <main>
+        <section>
+            <article style="align-self: auto;">
+                <fieldset class="corpo1">
+                    <legend class="legend">Preencha os Dados</legend>
+                    <form action="#" method="post" class="corpo2">
+                    <div>
+                        <label for="nome" ><strong>Nome Completo</strong> &nbsp;</label>
+                        <input type="text" id="nome" class="input" placeholder="Digite seu nome Completo" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="email" ><strong>Email</strong> &nbsp;</label>
+                        <input type="email" id="email" class="input" placeholder="Digite seu email" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="telefone" ><strong>Telefone</strong> &nbsp;</label>
+                        <input type="number" id="telefone" class="input" placeholder="+244 9xx xxx xxx" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="senha" ><strong>Senha</strong> &nbsp;</label>
+                        <input type="password" id="senha" class="input" placeholder="Crie uma senha" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="senhaConfirmar" ><strong>Confirmar senha</strong> &nbsp;</label>
+                        <input type="password" id="senhaConfirmar" class="input"
+                         placeholder="Repita a senha " required>
+                    </div>
+                    <br>
+                    <div>
+                        <input type="reset"  style="border-radius: 10px;padding:
+                         10px;border: none;background-color: rgb(215, 128, 128);cursor: pointer;"
+                          value="Apagar tudo">
+                    </div>
+                    <br>
+                    <div class="botao-enviar">
+                        <input value="Criar conta" id="Criar" onclick="criar()">&nbsp;<br>
+                    </div>
+                        <a href=""><p id="Resposta2"></p></a>
+                        <a href="Index.html"><p id="Resposta1"></p></a><br>
+                        já tem conta? <a href="#">Entrar</a>
+                </form>
+                </fieldset>
+            </article>
+        </section>
+    </main>
+       <!-- RODAPÉ-->
+    <footer class="rodape">
+        &copy;2026 | Ajuda | Todos os direitos reservados| Termos e Privacidades|
+         Contactos: sopport@AngoDelem.ao| Luanda,
+        Angola
+    </footer>
+</body>
+</html>
